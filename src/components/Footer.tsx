@@ -59,11 +59,11 @@ export function Footer() {
                 </a>
                 <a href="tel:+1234567890" className="flex items-center gap-3 text-gray-400 hover:text-cyan-400 transition-colors">
                   <Phone className="w-4 h-4" />
-                  <span>+1 (234) 567-890</span>
+                  <span>+88 01734059349</span>
                 </a>
                 <div className="flex items-center gap-3 text-gray-400">
                   <MapPin className="w-4 h-4" />
-                  <span>San Francisco, CA</span>
+                  <span>Dhaka Bangladesh</span>
                 </div>
               </div>
             </motion.div>
@@ -141,7 +141,7 @@ export function Footer() {
         {/* Copyright & Back to Top */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-white/10">
           <p className="text-gray-500 text-sm text-center sm:text-left">
-            © {new Date().getFullYear()} NovaTech. All rights reserved. Built with ❤️
+            © {new Date().getFullYear()} NovaTech. All rights reserved. Built with (Muhim)
           </p>
 
           <motion.button

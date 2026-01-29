@@ -161,7 +161,7 @@ export function Hero() {
                 ease: 'easeInOut',
               }}
               style={{ transformStyle: 'preserve-3d', perspective: 1000 }}
-              className="relative w-72 h-96 sm:w-80 sm:h-[28rem]"
+              className="relative w-72 h-96 sm:w-80 sm:h-[28rem] overflow-hidden"
             >
               <div className="absolute inset-0 bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl border border-white/10 shadow-2xl shadow-purple-500/20 overflow-hidden">
                 {/* Product Image */}
@@ -232,11 +232,12 @@ export function Hero() {
       </motion.div>
 
       {/* Scroll Indicator */}
-      <motion.div
+      <motion.a
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-30"
+        href='#Tech'
       >
         <motion.div
           animate={{ y: [0, 10, 0] }}
@@ -249,7 +250,7 @@ export function Hero() {
             className="w-1.5 h-3 bg-white/50 rounded-full mt-2"
           />
         </motion.div>
-      </motion.div>
+      </motion.a>
     </section>
   );
 }
